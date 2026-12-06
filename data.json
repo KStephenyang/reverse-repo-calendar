@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T05:10:25+08:00",
+  "updated_at": "2026-12-07T05:07:17+08:00",
   "fetch_status": {
     "reverse_repo": "ok",
     "forex": "ok",
@@ -1890,14 +1890,14 @@
           "price": 6.6706
         }
       ],
-      "date": "2026-12-06"
+      "date": "2026-12-07"
     },
     "cny": {
       "latest": {
         "price": 6.6706,
         "change_pct": 0
       },
-      "date": "2026-12-06"
+      "date": "2026-12-07"
     }
   },
   "futures": {
