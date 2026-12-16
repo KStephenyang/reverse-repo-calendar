@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T14:21:48+08:00",
+  "updated_at": "2026-12-17T05:32:50+08:00",
   "fetch_status": {
     "reverse_repo": "ok",
     "forex": "ok",
@@ -1765,14 +1765,10 @@
   "forex": {
     "cnh": {
       "latest": {
-        "price": 6.6986,
+        "price": 6.7118,
         "change_pct": 0
       },
       "history": [
-        {
-          "date": "2026-11-04",
-          "price": 6.6723
-        },
         {
           "date": "2026-11-05",
           "price": 6.6684
@@ -1888,16 +1884,20 @@
         {
           "date": "2026-12-15",
           "price": 6.6986
+        },
+        {
+          "date": "2026-12-16",
+          "price": 6.7118
         }
       ],
-      "date": "2026-12-16"
+      "date": "2026-12-17"
     },
     "cny": {
       "latest": {
-        "price": 6.6986,
+        "price": 6.7118,
         "change_pct": 0
       },
-      "date": "2026-12-16"
+      "date": "2026-12-17"
     }
   },
   "futures": {
@@ -1920,8 +1920,8 @@
   },
   "sentiment": {
     "latest": {
-      "date": "2026-12-15",
-      "value": 45.0,
+      "date": "2026-12-16",
+      "value": 45.4,
       "status": "中性",
       "note": "基于沪深300估值推算"
     },
@@ -1930,11 +1930,15 @@
   "commodities": {
     "gold": {
       "latest": {
-        "date": "2026-12-15",
-        "price": 798.46,
-        "change_pct": 0.12
+        "date": "2026-12-16",
+        "price": 795.88,
+        "change_pct": -0.32
       },
       "history": [
+        {
+          "date": "2026-12-16",
+          "price": 795.88
+        },
         {
           "date": "2026-12-15",
           "price": 798.46
@@ -2050,18 +2054,14 @@
         {
           "date": "2026-11-05",
           "price": 884.09
-        },
-        {
-          "date": "2026-11-04",
-          "price": 863.79
         }
       ]
     },
     "oil_cn": {
       "latest": {
-        "date": "2026-12-15",
-        "price": 545.5,
-        "change_pct": -0.16
+        "date": "2026-12-16",
+        "price": 538.8,
+        "change_pct": -1.23
       }
     }
   },
