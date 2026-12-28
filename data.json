@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T02:22:00+08:00",
+  "updated_at": "2026-12-29T07:13:17+08:00",
   "fetch_status": {
     "reverse_repo": "ok",
     "forex": "ok",
@@ -1765,14 +1765,10 @@
   "forex": {
     "cnh": {
       "latest": {
-        "price": 6.6791,
+        "price": 6.6831,
         "change_pct": 0
       },
       "history": [
-        {
-          "date": "2026-11-13",
-          "price": 6.6719
-        },
         {
           "date": "2026-11-16",
           "price": 6.6665
@@ -1888,16 +1884,20 @@
         {
           "date": "2026-12-24",
           "price": 6.6791
+        },
+        {
+          "date": "2026-12-28",
+          "price": 6.6831
         }
       ],
-      "date": "2026-12-28"
+      "date": "2026-12-29"
     },
     "cny": {
       "latest": {
-        "price": 6.6791,
+        "price": 6.6831,
         "change_pct": 0
       },
-      "date": "2026-12-28"
+      "date": "2026-12-29"
     }
   },
   "futures": {
@@ -1920,9 +1920,9 @@
   },
   "sentiment": {
     "latest": {
-      "date": "2026-12-25",
-      "value": 25.8,
-      "status": "恐惧",
+      "date": "2026-12-28",
+      "value": 23.3,
+      "status": "极度恐惧",
       "note": "基于沪深300估值推算"
     },
     "history": []
@@ -1930,11 +1930,15 @@
   "commodities": {
     "gold": {
       "latest": {
-        "date": "2026-12-25",
-        "price": 782.25,
-        "change_pct": -0.43
+        "date": "2026-12-28",
+        "price": 775.94,
+        "change_pct": -0.81
       },
       "history": [
+        {
+          "date": "2026-12-28",
+          "price": 775.94
+        },
         {
           "date": "2026-12-25",
           "price": 782.25
@@ -2050,18 +2054,14 @@
         {
           "date": "2026-11-17",
           "price": 832.5
-        },
-        {
-          "date": "2026-11-16",
-          "price": 829.49
         }
       ]
     },
     "oil_cn": {
       "latest": {
-        "date": "2026-12-25",
-        "price": 568.0,
-        "change_pct": 0.0
+        "date": "2026-12-28",
+        "price": 576.6,
+        "change_pct": 1.51
       }
     }
   },
