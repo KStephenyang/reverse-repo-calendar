@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T07:43:14+08:00",
+  "updated_at": "2027-01-01T04:26:00+08:00",
   "fetch_status": {
     "reverse_repo": "ok",
     "forex": "ok",
@@ -1765,14 +1765,10 @@
   "forex": {
     "cnh": {
       "latest": {
-        "price": 6.6621,
+        "price": 6.6665,
         "change_pct": 0
       },
       "history": [
-        {
-          "date": "2026-11-18",
-          "price": 6.6672
-        },
         {
           "date": "2026-11-19",
           "price": 6.6667
@@ -1888,16 +1884,20 @@
         {
           "date": "2026-12-30",
           "price": 6.6621
+        },
+        {
+          "date": "2026-12-31",
+          "price": 6.6665
         }
       ],
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     },
     "cny": {
       "latest": {
-        "price": 6.6621,
+        "price": 6.6665,
         "change_pct": 0
       },
-      "date": "2026-12-31"
+      "date": "2027-01-01"
     }
   },
   "futures": {
@@ -1920,21 +1920,25 @@
   },
   "sentiment": {
     "latest": {
-      "date": "2026-12-30",
-      "value": 21.9,
-      "status": "极度恐惧",
-      "note": "基于沪深300估值推算"
+      "date": "2027-01-01",
+      "value": 50.0,
+      "status": "中性",
+      "note": "API暂不可用，显示默认值"
     },
     "history": []
   },
   "commodities": {
     "gold": {
       "latest": {
-        "date": "2026-12-30",
-        "price": 765.53,
-        "change_pct": -1.72
+        "date": "2026-12-31",
+        "price": 768.36,
+        "change_pct": 0.37
       },
       "history": [
+        {
+          "date": "2026-12-31",
+          "price": 768.36
+        },
         {
           "date": "2026-12-30",
           "price": 765.53
@@ -2050,18 +2054,14 @@
         {
           "date": "2026-11-20",
           "price": 764.55
-        },
-        {
-          "date": "2026-11-19",
-          "price": 801.93
         }
       ]
     },
     "oil_cn": {
       "latest": {
-        "date": "2026-12-30",
-        "price": 555.8,
-        "change_pct": -3.81
+        "date": "2026-12-31",
+        "price": 573.3,
+        "change_pct": 3.15
       }
     }
   },
@@ -2201,10 +2201,14 @@
   "pmi": {
     "china_mfg": {
       "latest": {
-        "date": "2026-11",
-        "value": 49.4
+        "date": "2026-12",
+        "value": 49.5
       },
       "history": [
+        {
+          "date": "2026-12",
+          "value": 49.5
+        },
         {
           "date": "2026-11",
           "value": 49.4
@@ -2248,10 +2252,6 @@
         {
           "date": "2026-01",
           "value": 49.3
-        },
-        {
-          "date": "2025-12",
-          "value": 50.1
         }
       ]
     },
